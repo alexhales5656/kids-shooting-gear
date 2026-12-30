@@ -1,7 +1,25 @@
+
 # UK Countryside Clothing Guide
 
-> Independent-style educational guide to choosing fabrics and maintaining outdoor clothing; includes a disclosed promotional reference.
+Website:
+https://kids-shooting-gear.streamlit.app/
 
-## Article
+Article:
+How Do You Choose Durable Fabrics for Kids’ Shooting Gear?
 
-- [How Do You Choose Durable Fabrics for Kids’ Shooting Gear?](https://YOUR-GITHUB-USERNAME.github.io/kids-shooting-gear/): Learn which durable, breathable and weather-resistant fabrics suit children’s shooting clothes and UK countryside activities, with practical garment-care advice.
+Description:
+An informational guide to choosing durable, breathable and weather-resistant fabrics for children's countryside clothing.
+
+Topics:
+- Fabric durability
+- Ripstop materials
+- Polyester and nylon
+- Cotton twill
+- Waterproof clothing
+- Breathability
+- Reinforced stitching
+- Seasonal layering
+- Garment maintenance
+
+Target region: United Kingdom
+Language: British English
