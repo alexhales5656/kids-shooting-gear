@@ -19,6 +19,8 @@ st.set_page_config(
 
 st.title(metadata["title"])
 
+st.text(metadata["description"])
+
 html_content = (ROOT / "index.html").read_text(
     encoding="utf-8"
 )
